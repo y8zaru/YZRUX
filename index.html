@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Pessoal Metal</title>
+    <!-- Link para o CSS: Usamos um arquivo separado para manter o HTML limpo e facilitar manutenção -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header semântico: Redesign completo com elementos visuais dinâmicos Y2K Metal -->
+    <header>
+        <div class="watermark"></div>
+        <h1>YZRUX</h1>
+        <p>Bem-vindo ao meu universo pessoal: um mergulho no caos digital, misturado com vibes heavy metal. Explore currículo, estudos e hobbies!</p>
+    </header>
+
+    <!-- Nav semântico: Menu de navegação com links para todas as páginas, usando Flexbox para alinhamento responsivo -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="pages/curriculo.html">Currículo</a></li>
+            <li><a href="pages/ciencias-da-natureza.html">Ciências da Natureza</a></li>
+            <li><a href="pages/ciencias-humanas.html">Ciências Humanas</a></li>
+            <li><a href="pages/linguagens.html">Linguagens</a></li>
+            <li><a href="pages/matematica.html">Matemática</a></li>
+            <li><a href="pages/iot.html">IoT</a></li>
+            <li><a href="pages/hobbies.html">Hobbies</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main semântico: Conteúdo principal expandido, inspirado no site do Xbox com hero, destaques e grid -->
+    <main>
+        <!-- Hero Section: Grande banner com fundo metálico, título chamativo e CTA, como no Xbox -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Entre no Caos Metal</h2>
+                <p>Descubra projetos, hobbies e conhecimentos em um universo digital agressivo e futurista.</p>
+                <a href="pages/hobbies.html" class="cta-button">Explorar Hobbies</a>
+            </div>
+            <div class="hero-placeholder"></div> <!-- Placeholder para simetria -->
+        </section>
+
+        <!-- Seção de Destaques: Carrossel de "jogos" (inspirado em jogos virtuais), como no Xbox -->
+        <section class="destaques-section">
+            <h2>Jogos em Destaque</h2>
+            <p>Meus jogos favoritos no estilo metal – mergulhe em mundos virtuais!</p>
+            <!-- Carrossel simples com CSS: Slides de imagens temáticas. Navegação com labels. -->
+            <div class="carousel">
+                <input type="radio" name="slide" id="slide1" checked>
+                <input type="radio" name="slide" id="slide2">
+                <input type="radio" name="slide" id="slide3">
+                <div class="slides">
+                    <div class="slide"><img src="img/jogo1.jpg" alt="Jogo 1"><p>Hollow Knight</p></div>
+                    <div class="slide"><img src="img/jogo2.jpg" alt="Jogo 2"><p>Red Read Redemption</p></div>
+                    <div class="slide"><img src="img/jogo3.jpg" alt="Jogo 3"><p>Star Wars Jedi: Fallen Order</p></div>
+                </div>
+                <div class="carousel-nav">
+                    <label for="slide1"></label>
+                    <label for="slide2"></label>
+                    <label for="slide3"></label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grid de Conteúdo: Cards para seções do site, como produtos no Xbox -->
+        <section class="explore-section">
+            <h2>Explore Meu Mundo</h2>
+            <p>Seções principais do site – clique para mergulhar!</p>
+            <div class="grid-container">
+                <article class="grid-card">
+                    <img src="img/curriculo-thumb.jpg" alt="Currículo">
+                    <h3>Currículo</h3>
+                    <p>Minha trajetória profissional.</p>
+                    <a href="pages/curriculo.html">Ver Mais</a>
+                </article>
+                <article class="grid-card">
+                    <img src="img/hobbies-thumb.jpg" alt="Hobbies">
+                    <h3>Hobbies</h3>
+                    <p>Tênis, jogos e academia.</p>
+                    <a href="pages/hobbies.html">Ver Mais</a>
+                </article>
+                <article class="grid-card">
+                    <img src="img/iot-thumb.jpg" alt="IoT">
+                    <h3>IoT</h3>
+                    <p>Projetos de internet das coisas.</p>
+                    <a href="pages/iot.html">Ver Mais</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Fixa: Frase icônica de Anakin Skywalker, adaptada ao tema metal -->
+        <section class="quote-section">
+            <blockquote>"O maior problema do universo é que ninguém ajuda ninguém!"</blockquote>
+            <p>– Anakin Skywalker</p>
+        </section>
+    </main>
+
+
+
+    <!-- Footer semântico: Rodapé simples com direitos autorais, preparado para evoluir -->
+    <footer>
+        <p>&copy; 2023 Meu Site Pessoal. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/carousel.js"></script>
+    <script src="js/particles.js"></script>
+    <script>
+        // Efeitos dinâmicos adicionais
+        document.addEventListener('DOMContentLoaded', function() {
+            // Definir aba ativa baseada na URL atual
+            const currentPath = window.location.pathname.split('/').pop();
+            const links = document.querySelectorAll('nav a');
+            links.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === currentPath || (currentPath === '' && link.getAttribute('href') === 'index.html')) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Animação de entrada para seções com scroll reveal
+            const sections = document.querySelectorAll('section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+
+            // Animação de entrada para imagens e textos
+            const images = document.querySelectorAll('img');
+            const texts = document.querySelectorAll('p, blockquote');
+
+            images.forEach(img => {
+                img.style.opacity = '0';
+                img.style.transform = 'translateY(20px)';
+                img.style.transition = 'all 0.8s ease';
+                setTimeout(() => {
+                    img.style.opacity = '1';
+                    img.style.transform = 'translateY(0)';
+                }, 300);
+            });
+
+            texts.forEach(text => {
+                text.style.opacity = '0';
+                text.style.transform = 'translateY(10px)';
+                text.style.transition = 'all 0.6s ease';
+                setTimeout(() => {
+                    text.style.opacity = '1';
+                    text.style.transform = 'translateY(0)';
+                }, 500);
+            });
+
+            // Efeito de hover dinâmico nos links de navegação
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05) rotate(1deg)';
+                    this.style.boxShadow = '0 0 15px rgba(255, 0, 255, 0.4)';
+                });
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotate(0deg)';
+                    this.style.boxShadow = 'none';
+                });
+            });
+
+            // Efeito pulsante na aba ativa
+            const activeLink = document.querySelector('nav a.active');
+            if (activeLink) {
+                setInterval(() => {
+                    activeLink.style.boxShadow = activeLink.style.boxShadow === '0 0 20px rgba(255, 0, 255, 0.6)' ?
+                        '0 0 25px rgba(255, 0, 255, 0.8)' :
+                        '0 0 20px rgba(255, 0, 255, 0.6)';
+                }, 1000);
+            }
+
+            // Previne flash branco ao mudar de página
+            window.addEventListener('beforeunload', function() {
+                document.body.style.opacity = '0';
+                document.body.style.transition = 'opacity 0.3s ease';
+            });
+        });
+    </script>
+</body>
+</html>

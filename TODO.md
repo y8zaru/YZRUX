@@ -1,0 +1,8 @@
+- [x] Atualizar pages/linguagens.html para lobby com cartões linkando para novas páginas
+- [x] Criar pages/lingua-portuguesa.html
+- [x] Criar pages/artes.html
+- [x] Criar pages/lingua-inglesa.html
+- [x] Criar pages/educacao-fisica.html
+- [x] Adicionar frases de Star Wars no rodapé de todas as páginas (exceto currículo)
+- [x] Adicionar seções de citações icônicas de Star Wars em todas as páginas (exceto currículo)
+- [x] Padronizar cabeçalho com nome "YZRUX" em todas as páginas

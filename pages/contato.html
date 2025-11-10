@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Y2K Metal</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/particles.js"></script>
+</head>
+<body>
+    <!-- Header: Redesign completo com elementos visuais dinâmicos Y2K Metal -->
+    <header>
+        <div class="watermark"></div>
+        <h1>YZRUX</h1>
+        <p>DESENVOLVEDOR WEB & IoT</p>
+    </header>
+
+    <!-- Navegação: Barra completa abaixo do header -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="curriculo.html">Currículo</a></li>
+            <li><a href="ciencias-da-natureza.html">Ciências da Natureza</a></li>
+            <li><a href="ciencias-humanas.html">Ciências Humanas</a></li>
+            <li><a href="linguagens.html">Linguagens</a></li>
+            <li><a href="matematica.html">Matemática</a></li>
+            <li><a href="iot.html">IoT</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h1>Contato</h1>
+            <p>Entre em contato comigo para oportunidades, colaborações ou apenas para bater um papo sobre tecnologia e hobbies!</p>
+        </section>
+
+        <section>
+            <h2>Envie uma Mensagem</h2>
+            <form id="contactForm">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+            <div id="response"></div>
+        </section>
+
+        <section>
+            <h2>Informações de Contato</h2>
+            <div class="card-container">
+                <article class="project-card">
+                    <h3>Email</h3>
+                    <p>thomas.santos10@gmail.com</p>
+                    <a href="mailto:thomas.santos10@gmail.com" class="download-link">Enviar Email</a>
+                </article>
+                <article class="project-card">
+                    <h3>Localização</h3>
+                    <p>São Paulo, Brasil</p>
+                </article>
+                <article class="project-card">
+                    <h3>Redes Sociais</h3>
+                    <p>Conecte-se comigo no LinkedIn e GitHub</p>
+                    <a href="#" class="download-link">LinkedIn</a>
+                    <a href="#" class="download-link">GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Fixa: Frase icônica de Star Wars -->
+        <section class="quote-section">
+            <blockquote>"O maior problema do universo é que ninguém ajuda ninguém!"</blockquote>
+            <p>– Anakin Skywalker</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Thomas Santos. Todos os direitos reservados.</p>
+        <p>"O maior problema do universo é que ninguém ajuda ninguém!" – Anakin Skywalker</p>
+    </footer>
+    <script src="../js/contact.js"></script>
+</body>
+</html>
